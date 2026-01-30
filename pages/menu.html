@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore Rachy Foods delicious menu - appetizers, main courses, desserts, and beverages">
+    <title>Menu - Rachy Foods</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <img src="../images/logo.png" alt="Rachy Foods Logo" class="logo-img">
+                        <span class="logo-text">Rachy Foods</span>
+                    </div>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="../index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                    </ul>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Hero Slider -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <img src="../images/menu-bg1.jpg" alt="Ugandan Matoke">
+                <div class="slide-content">
+                    <h1 class="hero-title">Our Menu</h1>
+                    <p class="hero-subtitle">Authentic Ugandan Cuisine & More</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="../images/menu-bg2.jpg" alt="Rolex Street Food">
+                <div class="slide-content">
+                    <h1 class="hero-title">Local Favorites</h1>
+                    <p class="hero-subtitle">Discover a world of flavors</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="../images/menu-bg3.jpg" alt="Traditional Luwombo">
+                <div class="slide-content">
+                    <h1 class="hero-title">Royal Delicacies</h1>
+                    <p class="hero-subtitle">Traditional dishes steamed in banana leaves</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="../images/menu-bg4.jpg" alt="Pilao Rice">
+                <div class="slide-content">
+                    <h1 class="hero-title">Aromatic Dishes</h1>
+                    <p class="hero-subtitle">Fragrant rice and spiced meals</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="../images/menu-bg5.jpg" alt="Ugandan Platter">
+                <div class="slide-content">
+                    <h1 class="hero-title">Complete Meals</h1>
+                    <p class="hero-subtitle">Posho, beans, and grilled meats</p>
+                </div>
+            </div>
+        </div>
+        <button class="slider-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+        <button class="slider-btn next" onclick="changeSlide(1)">&#10095;</button>
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+        </div>
+    </section>
+
+    <!-- Menu Categories -->
+    <section class="menu-section">
+        <div class="container">
+            <div class="menu-tabs">
+                <button class="tab-btn active" onclick="showCategory('appetizers')">Appetizers</button>
+                <button class="tab-btn" onclick="showCategory('mains')">Main Courses</button>
+                <button class="tab-btn" onclick="showCategory('desserts')">Desserts</button>
+                <button class="tab-btn" onclick="showCategory('beverages')">Beverages</button>
+            </div>
+
+            <!-- Appetizers -->
+            <div id="appetizers" class="menu-category active">
+                <div class="section-header">
+                    <h2 class="section-title">Appetizers</h2>
+                    <p class="section-subtitle">Start your meal with these delightful starters</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/featured2.jpg" alt="Rolex">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Rolex (Rolled Eggs)</h3>
+                                <span class="price">UGX 5,000</span>
+                            </div>
+                            <p class="menu-item-description">Ugandan street food favorite - chapati rolled with eggs,
+                                tomatoes, onions, and cabbage</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/appetizer2.jpg" alt="Samosas">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Samosas (3 pieces)</h3>
+                                <span class="price">UGX 6,000</span>
+                            </div>
+                            <p class="menu-item-description">Crispy triangular pastries filled with spiced meat or
+                                vegetables, served with chili sauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/appetizer3.jpg" alt="Muchomo">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Muchomo (Grilled Meat)</h3>
+                                <span class="price">UGX 10,000</span>
+                            </div>
+                            <p class="menu-item-description">Skewered grilled goat or beef meat, marinated with local
+                                spices and served with kachumbari</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/appetizer4.jpg" alt="Nsenene">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Nsenene (Grasshoppers)</h3>
+                                <span class="price">UGX 8,000</span>
+                            </div>
+                            <p class="menu-item-description">Seasonal delicacy - crispy fried grasshoppers, a
+                                traditional Ugandan protein-rich snack</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/beverage1.jpg" alt="Fresh Juice">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Fresh Fruit Juice</h3>
+                                <span class="price">UGX 5,000</span>
+                            </div>
+                            <p class="menu-item-description">Freshly squeezed passion, pineapple, or mango juice</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/beverage2.jpg" alt="Soda">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Soft Drinks</h3>
+                                <span class="price">UGX 5,000</span>
+                            </div>
+                            <p class="menu-item-description">Coca-Cola, Pepsi, Fanta, Sprite, or Stoney</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Courses -->
+            <div id="mains" class="menu-category">
+                <div class="section-header">
+                    <h2 class="section-title">Main Courses</h2>
+                    <p class="section-subtitle">Hearty dishes that satisfy every craving</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/main1.jpg" alt="Matoke">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Matoke (Steamed Bananas)</h3>
+                                <span class="price">UGX 15,000</span>
+                            </div>
+                            <p class="menu-item-description">Traditional Ugandan dish - steamed green bananas served
+                                with groundnut sauce, beef, or chicken stew</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/main2.jpg" alt="Luwombo">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Luwombo (Steamed in Banana Leaves)</h3>
+                                <span class="price">UGX 20,000</span>
+                            </div>
+                            <p class="menu-item-description">Royal Buganda delicacy - chicken, beef, or fish steamed in
+                                banana leaves with vegetables and groundnut paste</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/main3.jpg" alt="Posho and Beans">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Posho & Beans</h3>
+                                <span class="price">UGX 10,000</span>
+                            </div>
+                            <p class="menu-item-description">Ugandan staple - maize flour posho served with seasoned
+                                beans, vegetables, and optional meat or fish</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/main4.jpg" alt="Katogo">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Katogo (Breakfast Special)</h3>
+                                <span class="price">UGX 12,000</span>
+                            </div>
+                            <p class="menu-item-description">Popular Ugandan breakfast - matoke or cassava cooked with
+                                beans, beef, or offals in a rich sauce</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/main5.jpg" alt="Chicken and Chips">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Chicken & Chips</h3>
+                                <span class="price">UGX 18,000</span>
+                            </div>
+                            <p class="menu-item-description">Crispy fried chicken pieces served with golden french fries
+                                and ketchup - a Ugandan favorite!</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/main6.jpg" alt="Beef Burger">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Beef Burger with Fries</h3>
+                                <span class="price">UGX 15,000</span>
+                            </div>
+                            <p class="menu-item-description">Juicy beef patty with lettuce, tomatoes, onions, cheese,
+                                and special sauce, served with crispy fries</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/main1.jpg" alt="Pilao">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Pilao (Spiced Rice)</h3>
+                                <span class="price">UGX 14,000</span>
+                            </div>
+                            <p class="menu-item-description">Fragrant Ugandan rice dish cooked with meat, vegetables,
+                                and aromatic spices - a local favorite!</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/main2.jpg" alt="Pizza">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Pizza (Large)</h3>
+                                <span class="price">UGX 25,000</span>
+                            </div>
+                            <p class="menu-item-description">Delicious pizza with your choice of toppings - pepperoni,
+                                chicken, vegetables, or mixed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div id="desserts" class="menu-category">
+                <div class="section-header">
+                    <h2 class="section-title">Desserts</h2>
+                    <p class="section-subtitle">Sweet endings to your perfect meal</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/dessert1.jpg" alt="Mandazi">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Mandazi (African Donuts)</h3>
+                                <span class="price">UGX 5,000</span>
+                            </div>
+                            <p class="menu-item-description">Sweet fried dough - Ugandan donuts perfect with tea or
+                                coffee, served warm</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/dessert2.jpg" alt="Chapati with Sugar">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Chapati with Sugar</h3>
+                                <span class="price">UGX 5,000</span>
+                            </div>
+                            <p class="menu-item-description">Soft Ugandan flatbread sprinkled with sugar - a sweet local
+                                treat</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/dessert3.jpg" alt="Cheesecake">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>New York Cheesecake</h3>
+                                <span class="price">UGX 7,000</span>
+                            </div>
+                            <p class="menu-item-description">Creamy cheesecake with graham cracker crust, topped with
+                                fresh berries</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/dessert4.jpg" alt="Ice Cream">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Artisan Ice Cream</h3>
+                                <span class="price">UGX 5,000</span>
+                            </div>
+                            <p class="menu-item-description">Three scoops of premium ice cream in your choice of flavors
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Beverages -->
+            <div id="beverages" class="menu-category">
+                <div class="section-header">
+                    <h2 class="section-title">Beverages</h2>
+                    <p class="section-subtitle">Refreshing drinks to complement your meal</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/beverage1.jpg" alt="Passion Juice">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Fresh Passion Juice</h3>
+                                <span class="price">UGX 5,000</span>
+                            </div>
+                            <p class="menu-item-description">Freshly squeezed passion fruit juice - sweet, tangy, and
+                                refreshing</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/beverage2.jpg" alt="Bushera">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Bushera (Millet Porridge)</h3>
+                                <span class="price">UGX 6,000</span>
+                            </div>
+                            <p class="menu-item-description">Traditional Ugandan fermented millet drink - nutritious and
+                                naturally sweet</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/beverage3.jpg" alt="Coffee">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Specialty Coffee</h3>
+                                <span class="price">UGX 5,000</span>
+                            </div>
+                            <p class="menu-item-description">Espresso, cappuccino, latte, or americano made from premium
+                                beans</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/beverage4.jpg" alt="Mocktail">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Tropical Mocktail</h3>
+                                <span class="price">UGX 7,000</span>
+                            </div>
+                            <p class="menu-item-description">Refreshing blend of tropical fruits, mint, and sparkling
+                                water</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/beverage1.jpg" alt="Soda">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Soda (Coca-Cola/Pepsi/Fanta)</h3>
+                                <span class="price">UGX 5,000</span>
+                            </div>
+                            <p class="menu-item-description">Chilled soft drinks - Coca-Cola, Pepsi, Fanta, Sprite, or
+                                Stoney</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/beverage2.jpg" alt="Pineapple Juice">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Fresh Pineapple Juice</h3>
+                                <span class="price">UGX 5,000</span>
+                            </div>
+                            <p class="menu-item-description">Freshly squeezed pineapple juice - sweet and tropical</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/beverage3.jpg" alt="Mango Juice">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Fresh Mango Juice</h3>
+                                <span class="price">UGX 6,000</span>
+                            </div>
+                            <p class="menu-item-description">Freshly blended mango juice - rich, creamy, and delicious
+                            </p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="../images/beverage4.jpg" alt="Water">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Mineral Water</h3>
+                                <span class="price">UGX 5,000</span>
+                            </div>
+                            <p class="menu-item-description">Bottled mineral water - still or sparkling</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Rachy Foods</h3>
+                    <p>Bringing culinary excellence to your table since 2020</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li>📍 123 Rachy Street, kampala</li>
+                        <li>📞 0750212534</li>
+                        <li>✉️ rachyfoods@gmail.com</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <ul class="opening-hours">
+                        <li>Mon - Fri: 10:00 AM - 11:00 PM</li>
+                        <li>Sat - Sun: 9:00 AM - 12:00 AM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rachy Foods. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

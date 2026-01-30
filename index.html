@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Rachy Foods - Your premier destination for delicious meals and exceptional dining experience">
+    <title>Rachy Foods - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <img src="images/logo.png" alt="Rachy Foods Logo" class="logo-img">
+                        <span class="logo-text">Rachy Foods</span>
+                    </div>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html" class="nav-link active">Home</a></li>
+                        <li><a href="pages/about.html" class="nav-link">About</a></li>
+                        <li><a href="pages/menu.html" class="nav-link">Menu</a></li>
+                        <li><a href="pages/contact.html" class="nav-link">Contact Us</a></li>
+                    </ul>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Slider -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <img src="images/hero1.jpg" alt="Delicious Food">
+                <div class="slide-content">
+                    <h1 class="hero-title">Welcome to Rachy Foods</h1>
+                    <p class="hero-subtitle">Experience culinary excellence with every bite</p>
+                    <a href="pages/menu.html" class="btn btn-primary">Explore Menu</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="images/hero2.jpg" alt="Fresh Ingredients">
+                <div class="slide-content">
+                    <h1 class="hero-title">Fresh Ingredients Daily</h1>
+                    <p class="hero-subtitle">Quality you can taste in every dish</p>
+                    <a href="pages/menu.html" class="btn btn-primary">Order Now</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="images/hero3.jpg" alt="Premium Dining">
+                <div class="slide-content">
+                    <h1 class="hero-title">Premium Dining Experience</h1>
+                    <p class="hero-subtitle">Where taste meets perfection</p>
+                    <a href="pages/menu.html" class="btn btn-primary">Reserve Table</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="images/hero4.jpg" alt="Traditional Luwombo">
+                <div class="slide-content">
+                    <h1 class="hero-title">Authentic Ugandan Cuisine</h1>
+                    <p class="hero-subtitle">Traditional Luwombo - A Royal Delicacy</p>
+                    <a href="pages/menu.html" class="btn btn-primary">Try Our Specials</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="images/hero5.jpg" alt="Pilao Rice">
+                <div class="slide-content">
+                    <h1 class="hero-title">Flavorful Ugandan Dishes</h1>
+                    <p class="hero-subtitle">Aromatic Pilao & More Local Favorites</p>
+                    <a href="pages/menu.html" class="btn btn-primary">Order Now</a>
+                </div>
+            </div>
+        </div>
+        <button class="slider-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+        <button class="slider-btn next" onclick="changeSlide(1)">&#10095;</button>
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Ugandan Dishes</h2>
+                <p class="section-subtitle">Authentic African flavors from our kitchen</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/featured1.jpg" alt="Matoke">
+                        <span class="badge">Traditional</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Matoke (Steamed Bananas)</h3>
+                        <p class="product-description">Traditional Ugandan dish with groundnut sauce and beef stew</p>
+                        <div class="product-footer">
+                            <span class="price">UGX 15,000</span>
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/featured2.jpg" alt="Rolex">
+                        <span class="badge popular">Popular</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Rolex (Rolled Eggs)</h3>
+                        <p class="product-description">Ugandan street food - chapati rolled with eggs and vegetables</p>
+                        <div class="product-footer">
+                            <span class="price">UGX 5,000</span>
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/featured3.jpg" alt="Chicken and Chips">
+                        <span class="badge new">Favorite</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Chicken & Chips</h3>
+                        <p class="product-description">Crispy fried chicken with golden fries - a Ugandan favorite!</p>
+                        <div class="product-footer">
+                            <span class="price">UGX 18,000</span>
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/featured4.jpg" alt="Luwombo">
+                        <span class="badge">Royal Dish</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Luwombo</h3>
+                        <p class="product-description">Royal Buganda delicacy steamed in banana leaves</p>
+                        <div class="product-footer">
+                            <span class="price">UGX 20,000</span>
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/featured5.jpg" alt="Pilao">
+                        <span class="badge new">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pilao (Spiced Rice)</h3>
+                        <p class="product-description">Fragrant rice with meat, vegetables, and aromatic spices</p>
+                        <div class="product-footer">
+                            <span class="price">UGX 14,000</span>
+                            <button class="btn btn-secondary">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Rachy Foods?</h2>
+                <p class="section-subtitle">Excellence in every aspect of dining</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/quality.png" alt="Quality">
+                    </div>
+                    <h3>Premium Quality</h3>
+                    <p>Only the finest ingredients sourced from trusted suppliers</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/chef.png" alt="Expert Chefs">
+                    </div>
+                    <h3>Expert Chefs</h3>
+                    <p>Culinary masters with years of international experience</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/delivery.png" alt="Fast Delivery">
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Hot and fresh meals delivered to your doorstep</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/service.png" alt="Service">
+                    </div>
+                    <h3>24/7 Service</h3>
+                    <p>Always here to serve you, anytime you crave</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Food Gallery</h2>
+                <p class="section-subtitle">A visual feast for your eyes</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/gallery1.jpg" alt="Food Item 1">
+                    <div class="gallery-overlay">
+                        <span>Delicious Appetizers</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery2.jpg" alt="Food Item 2">
+                    <div class="gallery-overlay">
+                        <span>Main Courses</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery3.jpg" alt="Food Item 3">
+                    <div class="gallery-overlay">
+                        <span>Fresh Salads</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery4.jpg" alt="Food Item 4">
+                    <div class="gallery-overlay">
+                        <span>Desserts</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery5.jpg" alt="Food Item 5">
+                    <div class="gallery-overlay">
+                        <span>Beverages</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery6.jpg" alt="Food Item 6">
+                    <div class="gallery-overlay">
+                        <span>Special Dishes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Rachy Foods</h3>
+                    <p>Bringing culinary excellence to your table since 2024</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Tiktok</a>
+                        <a href="#" class="social-link">WhatsApp</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="pages/about.html">About</a></li>
+                        <li><a href="pages/menu.html">Menu</a></li>
+                        <li><a href="pages/contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li>📍 123 Rachy Street, kampala</li>
+                        <li>📞 0750212534</li>
+                        <li>✉️ rachyfoods@gmail.com</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <ul class="opening-hours">
+                        <li>Mon - Fri: 10:00 AM - 11:00 PM</li>
+                        <li>Sat - Sun: 9:00 AM - 12:00 AM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rachy Foods. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
